@@ -35,8 +35,7 @@ def created_user():
     }
     
     # Создание пользователя
-    response_create = requests.post(f'{Url.create_user}', json=user_data)
-    print(f"Создание пользователя: {response_create.status_code}")
+    requests.post(f'{Url.create_user}', json=user_data)
     
     return user_data
 
